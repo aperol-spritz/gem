@@ -1,0 +1,271 @@
+{
+  "id": "gem",
+  "title": "GEM",
+  "description": "Документы, ресурсы и автоматизация D&D 2024 для системы dnd5e.",
+  "version": "0.8.10",
+  "compatibility": {
+    "minimum": "14.369",
+    "verified": "14.370",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "GEM"
+    }
+  ],
+  "url": "https://github.com/aperol-spritz/gem",
+  "manifest": "https://github.com/aperol-spritz/gem/releases/latest/download/module.json",
+  "download": "https://github.com/aperol-spritz/gem/releases/download/v0.8.10/gem.zip",
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.6",
+          "verified": "6.1.1"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs",
+    "scripts/automation/rule-flags.mjs",
+    "scripts/automation/token-images.mjs"
+  ],
+  "documentTypes": {
+    "ActiveEffect": {
+      "aura": {}
+    }
+  },
+  "packs": [
+    {
+      "name": "actors",
+      "label": "GEM — Актёры",
+      "banner": "modules/gem/assets/banners/actors.webp",
+      "path": "packs/actors",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "character",
+            "npc",
+            "vehicle"
+          ]
+        }
+      }
+    },
+    {
+      "name": "tables",
+      "label": "GEM — Таблицы",
+      "banner": "modules/gem/assets/banners/tables.webp",
+      "path": "packs/tables",
+      "type": "RollTable",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "spells",
+      "label": "GEM — Заклинания",
+      "banner": "modules/gem/assets/banners/spells.webp",
+      "path": "packs/spells",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "equipment",
+      "label": "GEM — Экипировка",
+      "banner": "modules/gem/assets/banners/equipment.webp",
+      "path": "packs/equipment",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "bastions",
+      "label": "GEM — Бастионы",
+      "banner": "modules/gem/assets/banners/bastions.webp",
+      "path": "packs/bastions",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "phb",
+      "label": "GEM — Книга игрока",
+      "banner": "modules/gem/assets/banners/phb.webp",
+      "path": "packs/phb",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "display": "table-of-contents"
+      }
+    },
+    {
+      "name": "dmg",
+      "label": "GEM — Книга мастера",
+      "banner": "modules/gem/assets/banners/dmg.webp",
+      "path": "packs/dmg",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "display": "table-of-contents"
+      }
+    },
+    {
+      "name": "mm",
+      "label": "GEM — Бестиарий",
+      "banner": "modules/gem/assets/banners/mm.webp",
+      "path": "packs/mm",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "display": "table-of-contents"
+      }
+    },
+    {
+      "name": "features",
+      "label": "GEM — Особенности чудовищ",
+      "path": "packs/features",
+      "banner": "modules/gem/assets/banners/features.webp",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "feats",
+      "label": "GEM — Черты",
+      "banner": "modules/gem/assets/banners/feats.webp",
+      "path": "packs/feats",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "origins",
+      "label": "GEM — Происхождения",
+      "banner": "modules/gem/assets/banners/origins.webp",
+      "path": "packs/origins",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "classes",
+      "label": "GEM — Классы",
+      "banner": "modules/gem/assets/banners/classes.webp",
+      "path": "packs/classes",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "effects",
+      "label": "GEM — Эффекты",
+      "path": "packs/effects",
+      "type": "ActiveEffect",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "banner": "modules/gem/assets/banners/effects.webp"
+    }
+  ],
+  "flags": {
+    "dnd5e": {
+      "sourceBooks": {
+        "PHB 2024": "Книга игрока [Player's Handbook] (2024)",
+        "DMG 2024": "Книга мастера [Dungeon Master's Guide] (2024)",
+        "MM 2024": "Бестиарий [Monster Manual] (2024)"
+      }
+    }
+  },
+  "styles": [
+    "styles/main.css"
+  ],
+  "languages": [
+    {
+      "lang": "ru",
+      "name": "Russian",
+      "path": "lang/ru.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "GEM",
+      "packs": [
+        "actors",
+        "tables",
+        "spells",
+        "equipment",
+        "bastions",
+        "phb",
+        "dmg",
+        "mm",
+        "features",
+        "feats",
+        "origins",
+        "classes",
+        "effects"
+      ],
+      "color": "#b9d7ef"
+    }
+  ]
+}
